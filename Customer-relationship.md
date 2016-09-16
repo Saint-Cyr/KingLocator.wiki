@@ -1,6 +1,6 @@
 In order to make it easy for Customer (eg. Ecobank, GN Bank, ICGC, KFC,...) to use the system with the respect of the terms and conditions ( Contract terms, Fee Cost, ...), the current page provides some useful information  for it.
 
-###  Diffrent types of customers
+###  Types of customer
 * Public customer: Customer who don't need a private interface (Native mobile app, Website, Webservice) for theire own customers. The only interface they will have will be the those provided by WONSANO to the public (Mobile app, Web application) This might be for example a Group of restaurants, Church,... The size of this kind of customer is generally limited within one town. This customer use WONSANO in respect of the contract terms (C1)
 
 * Private customer (VIP Customer): Customer who need to make difference to others by providing a private and custom interface  (Native mobile app, Website, Webservice) for it own customers. Example: ICGC, Ecobank, GNBank, KFC. Based on the contract terms (C2) the customer might want it private interface to show other customer information also or not (Eg: ICGC would like it mobile app to show not only all the nearest local church and convenant familly but also, all the nearest ATM & Branch of Prudential Bank)
