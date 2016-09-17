@@ -1,6 +1,6 @@
 * Install Alice fixtures bundle--(OK)--
 * Set up PHPUnit to load fixtures--(OK)--
-* Define test case documentation
+* Define test case documentation--(OK)--
 * Design final algorithm for sorting interest based on distance between current location and an interest
 * Code the service of sorting in TDD way
 * Sent the current location to the server from the search page
