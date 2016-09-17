@@ -10,3 +10,10 @@
 * Design the algorithme for the coordonate calculation
 * Update the result view
 * Design search view (Home page)
+
+-------------Main topic---------------------
+* Finish the back-end
+* Update the registration
+* Design the search page (Home page)
+* Make sure for mobile device compatibility
+-------------End topic----------------------
