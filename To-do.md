@@ -1,12 +1,12 @@
 * Install Alice fixtures bundle--(OK)--
 * Set up PHPUnit to load fixtures--(OK)--
 * Define test case documentation--(OK)--
-* Implement the AJAX search
+* Implement the AJAX search--(OK)--
 * Update the search of CategoryInstance to consider search by Category Name also
 * Implement the following workflow: from search page when click on a CategoryInstance, the system direct straight to result page if the CategoryInstance does have only one Icon. Otherwise, direct to an intermediate to ask the user to choose an icon.
-* Update the data model: Logo->Icon
+* Update the data model: Logo->Icon------(OK)------
 * Update the automated test (very important) to all pass
-* Update the fixtures to add two CategoryInstance (ICGC and Ecobank) plus 6 interest 
+* Update the fixtures to add two CategoryInstance (ICGC and Ecobank) plus 6 interest-----(OK)------
 * Update the list of the interests display in the search view to make sure of proper alignment:
     - set common image property width & hight
     - set common text content length
@@ -20,8 +20,8 @@
 * Add image to the registration of an Interest
 * Install bundle for coordonate calculation --(OK)--
 * Design the algorithme for the coordonate calculation---(OK)---
-* Update the result view
-* Design search view (Home page)
+* Update the result view---------(OK)------
+* Design search view (Home page)-------(OK)-------
 
 -------------Main topic---------------------
 * Finish the back-end--(OK)---
