@@ -26,6 +26,6 @@
 -------------Main topic---------------------
 * Finish the back-end--(OK)---
 * Update the registration
-* Design the search page (Home page)
+* Design the search page (Home page)---(OK)---
 * Make sure for mobile device compatibility
 -------------End topic----------------------
