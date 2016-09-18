@@ -2,6 +2,9 @@
 * Set up PHPUnit to load fixtures--(OK)--
 * Define test case documentation--(OK)--
 * Implement the AJAX search
+* Update the list of the interests display in the search view to make sure of proper alignment:
+    - set common image property width & hight
+    - set common text content length
 * Update the registration page to pick the current location automatically
 * Design the system of URL with tage like on facebook, tweeter, ...
 * Design final algorithm for sorting interest based on distance between current location and an interest--(OK)--
