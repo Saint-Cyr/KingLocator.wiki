@@ -2,6 +2,7 @@
 * Set up PHPUnit to load fixtures--(OK)--
 * Define test case documentation--(OK)--
 * Implement the AJAX search
+* Update the data model: Logo->Icon
 * Update the automated test (very important) to all pass
 * Update the fixtures to add two CategoryInstance (ICGC and Ecobank) plus 6 interest 
 * Update the list of the interests display in the search view to make sure of proper alignment:
