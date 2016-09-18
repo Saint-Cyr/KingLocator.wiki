@@ -2,6 +2,7 @@
 * Set up PHPUnit to load fixtures--(OK)--
 * Define test case documentation--(OK)--
 * Implement the AJAX search
+* Implement the following workflow: from search page when click on a CategoryInstance, the system direct straight to result page if the CategoryInstance does have only one Icon. Otherwise, direct to an intermediate to ask the user to choose an icon.
 * Update the data model: Logo->Icon
 * Update the automated test (very important) to all pass
 * Update the fixtures to add two CategoryInstance (ICGC and Ecobank) plus 6 interest 
