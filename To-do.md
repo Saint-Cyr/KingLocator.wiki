@@ -3,6 +3,8 @@
 * Define test case documentation--(OK)--
 * Implement the AJAX search--(OK)--
 * Add icon to the interest registration
+* Set-up other registration on back-end
+* Change the favicon
 * Make Edition of an interest possible at two level
     - coordonate
     - profile information
