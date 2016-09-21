@@ -4,8 +4,8 @@
 * Implement the AJAX search--(OK)--
 * Add icon to the interest registration--(OK)--
 * Set-up other registration on back-end--(ok)--
-* Set-up registration of CategoryInstance on the Back-end
-* Design the ACL in the current documentation
+* Set-up registration of CategoryInstance on the Back-end---(OK)--
+* Design the ACL in the current documentation---(OK)---
 * Implement the ACL
 * Link the ACL to the registration of a categoryInstance
 * Link the ACL to the registration of an interest
