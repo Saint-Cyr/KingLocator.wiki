@@ -8,9 +8,9 @@
 * Set-up other registration on back-end--(ok)--
 * Set-up registration of CategoryInstance on the Back-end---(OK)--
 * Design the ACL in the current documentation---(OK)---
-* Implement the ACL
-* Link the ACL to the registration of a categoryInstance
-* Link the ACL to the registration of an interest
+* Implement the ACL -----(OK)----
+* Link the ACL to the registration of a categoryInstance-----(OK)----
+* Link the ACL to the registration of an interest-----(OK)-------
 * Change the favicon
 * Make Edition of an interest possible at two level
     - coordonate
