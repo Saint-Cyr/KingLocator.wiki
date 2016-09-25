@@ -1,4 +1,5 @@
 * Design all the three types of interest for Ecobank
+* Add the distance feature
 * Install Alice fixtures bundle--(OK)--
 * Set up PHPUnit to load fixtures--(OK)--
 * Define test case documentation--(OK)--
